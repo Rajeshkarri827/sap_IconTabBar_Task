@@ -1,0 +1,27 @@
+{
+  "Week1": [
+    { "ID": 1, "EmployeeName": "Tamojit Chatterjee", "PositionTitle": "Document Controller / BIM Engineer", "PAFNum": 15, "hours": [2, 4, 6, 8, 5] },
+    { "ID": 2, "EmployeeName": "Tyrer Philip", "PositionTitle": "Project Director", "PAFNum": 5, "hours": [7, 8, 4, 3, 3] },
+    { "ID": 3, "EmployeeName": "Richard Childs", "PositionTitle": "Commercial Manager", "PAFNum": 17, "hours": [9, 2, 5, 8, 1] },
+    { "ID": 4, "EmployeeName": "Paolo Muiri", "PositionTitle": "Senior Project Manager", "PAFNum": 6, "hours": [6, 3, 5, 7, 2] },
+    { "ID": 5, "EmployeeName": "James Akkawi", "PositionTitle": "Design / Technical Director", "PAFNum": 4, "hours": [3, 6, 2, 9, 5] },
+    { "ID": 6, "EmployeeName": "Abdulaziz Alshanqiti", "PositionTitle": "Administrator / DC", "PAFNum": 9, "hours": [8, 4, 3, 2, 5] },
+    { "ID": 7, "EmployeeName": "Khalid Ali", "PositionTitle": "Junior Project Manager", "PAFNum": 14, "hours": [6, 3, 8, 2, 7] },
+    { "ID": 8, "EmployeeName": "Preetam Deshmukh", "PositionTitle": "Project Control Manager", "PAFNum": 20, "hours": [7, 4, 5, 3, 5] },
+    { "ID": 9, "EmployeeName": "Slobodan Prosenica", "PositionTitle": "Design Director", "PAFNum": 16, "hours": [4, 3, 4, 9, 7] },
+    { "ID": 10, "EmployeeName": "Dimitrios Apostolou", "PositionTitle": "Design Manager (MEP) (UG)", "PAFNum": 12, "hours": [8, 3, 6, 2, 1] }
+  ],
+
+  "Week2": [
+    { "ID": 1, "EmployeeName": "Tamojit Chatterjee", "PositionTitle": "Document Controller / BIM Engineer", "PAFNum": 15, "hours": [5, 5, 5, 5, 5] },
+    { "ID": 2, "EmployeeName": "Abdulaziz Alshanqiti", "PositionTitle": "Administrator / DC", "PAFNum": 9, "hours": [6, 6, 6, 6, 6] },
+    { "ID": 3, "EmployeeName": "Tyrer Philip", "PositionTitle": "Project Director", "PAFNum": 5, "hours": [10, 10, 10, 10, 10] },
+    { "ID": 4, "EmployeeName": "Richard Childs", "PositionTitle": "Commercial Manager", "PAFNum": 17, "hours": [10, 10, 10, 10, 10] },
+    { "ID": 5, "EmployeeName": "Khalid Ali", "PositionTitle": "Junior Project Manager", "PAFNum": 14, "hours": [6, 6, 6, 6, 6] },
+    { "ID": 6, "EmployeeName": "Preetam Deshmukh", "PositionTitle": "Project Control Manager", "PAFNum": 20, "hours": [10, 10, 10, 10, 10] },
+    { "ID": 7, "EmployeeName": "Slobodan Prosenica", "PositionTitle": "Design Director", "PAFNum": 16, "hours": [10, 10, 10, 10, 10] },
+    { "ID": 8, "EmployeeName": "Paolo Muiri", "PositionTitle": "Senior Project Manager", "PAFNum": 6, "hours": [10, 10, 10, 10, 10] },
+    { "ID": 9, "EmployeeName": "Dimitrios Apostolou", "PositionTitle": "Design Manager (MEP) (UG)", "PAFNum": 12, "hours": [10, 10, 10, 10, 10] },
+    { "ID": 10, "EmployeeName": "James Akkawi", "PositionTitle": "Design / Technical Director", "PAFNum": 4, "hours": [10, 10, 10, 10, 10] }
+  ]
+}

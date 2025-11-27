@@ -1,0 +1,184 @@
+<mvc:View
+    controllerName="naruto.icontaskbar.controller.View1"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m"
+    xmlns:table="sap.ui.table">
+
+    <Page id="_IDGenPage" title="Employee Weekly Hours">
+
+        <content>
+
+            <IconTabBar id="idIconTabBar" select=".onTabSelect">
+
+                <items>
+                    <IconTabFilter id="_IDGenIconTabFilter" key="Week1" text="Week 1">
+                        <table:Table
+                            id="idTable1"
+                            rows="{employeeModel>/Week1}"
+                            selectionMode="None">
+
+                            <table:columns>
+                                <table:Column id="_IDGenColumn1">
+                                    <Label id="_IDGenLabel" text="ID"/>
+                                    <table:template>
+                                        <Text id="_IDGenText" text="{employeeModel>ID}"/>
+                                    </table:template>
+                                </table:Column>
+
+                                <table:Column id="_IDGenColumn2">
+                                    <Label id="_IDGenLabel1" text="Employee Name"/>
+                                    <table:template>
+                                        <Text id="_IDGenText1" text="{employeeModel>EmployeeName}"/>
+                                    </table:template>
+                                </table:Column>
+
+                                <table:Column id="_IDGenColumn3">
+                                    <Label id="_IDGenLabel2" text="Position Title"/>
+                                    <table:template>
+                                        <Text id="_IDGenText2" text="{employeeModel>PositionTitle}"/>
+                                    </table:template>
+                                </table:Column>
+
+                                <table:Column id="_IDGenColumn4">
+                                    <Label id="_IDGenLabel3" text="PAF Num"/>
+                                    <table:template>
+                                        <Text id="_IDGenText3" text="{employeeModel>PAFNum}"/>
+                                    </table:template>
+                                </table:Column>
+
+                                <table:Column id="_IDGenColumn5">
+                                    <Label id="_IDGenLabel4" text="Day 1"/>
+                                    <table:template>
+                                        <Text id="_IDGenText4" text="{employeeModel>hours/0}"/>
+                                    </table:template>
+                                </table:Column>
+
+                                <table:Column id="_IDGenColumn6">
+                                    <Label id="_IDGenLabel5" text="Day 2"/>
+                                    <table:template>
+                                        <Text id="_IDGenText5" text="{employeeModel>hours/1}"/>
+                                    </table:template>
+                                </table:Column>
+
+                                <table:Column id="_IDGenColumn7">
+                                    <Label id="_IDGenLabel6" text="Day 3"/>
+                                    <table:template>
+                                        <Text id="_IDGenText6" text="{employeeModel>hours/2}"/>
+                                    </table:template>
+                                </table:Column>
+
+                                <table:Column id="_IDGenColumn8">
+                                    <Label id="_IDGenLabel7" text="Day 4"/>
+                                    <table:template>
+                                        <Text id="_IDGenText7" text="{employeeModel>hours/3}"/>
+                                    </table:template>
+                                </table:Column>
+
+                                <table:Column id="_IDGenColumn9">
+                                    <Label id="_IDGenLabel8" text="Day 5"/>
+                                    <table:template>
+                                        <Text id="_IDGenText8" text="{employeeModel>hours/4}"/>
+                                    </table:template>
+                                </table:Column>
+
+                                <table:Column id="_IDGenColumn10">
+                                    <Label id="_IDGenLabel9" text="Total"/>
+                                    <table:template>
+                                        <Text id="_IDGenText9" text="{employeeModel>Total}"/>
+                                    </table:template>
+                                </table:Column>
+                            </table:columns>
+                        </table:Table>
+                    </IconTabFilter>
+
+                    <IconTabFilter id="_IDGenIconTabFilter1" key="Week2" text="Week 2">
+                        <table:Table
+                            id="idTable2"
+                            rows="{employeeModel>/Week2}"
+                            selectionMode="None">
+
+                            <table:columns>
+                                <table:Column id="_IDGenColumn11">
+                                    <Label id="_IDGenLabel10" text="ID"/>
+                                    <table:template>
+                                        <Text id="_IDGenText10" text="{employeeModel>ID}"/>
+                                    </table:template>
+                                </table:Column>
+
+                                <table:Column id="_IDGenColumn12">
+                                    <Label id="_IDGenLabel11" text="Employee Name"/>
+                                    <table:template>
+                                        <Text id="_IDGenText11" text="{employeeModel>EmployeeName}"/>
+                                    </table:template>
+                                </table:Column>
+
+                                <table:Column id="_IDGenColumn13">
+                                    <Label id="_IDGenLabel12" text="Position Title"/>
+                                    <table:template>
+                                        <Text id="_IDGenText12" text="{employeeModel>PositionTitle}"/>
+                                    </table:template>
+                                </table:Column>
+
+                                <table:Column id="_IDGenColumn14">
+                                    <Label id="_IDGenLabel13" text="PAF Num"/>
+                                    <table:template>
+                                        <Text id="_IDGenText13" text="{employeeModel>PAFNum}"/>
+                                    </table:template>
+                                </table:Column>
+
+                                <table:Column id="_IDGenColumn15">
+                                    <Label id="_IDGenLabel14" text="Day 1"/>
+                                    <table:template>
+                                        <Text id="_IDGenText14" text="{employeeModel>hours/0}"/>
+                                    </table:template>
+                                </table:Column>
+
+                                <table:Column id="_IDGenColumn16">
+                                    <Label id="_IDGenLabel15" text="Day 2"/>
+                                    <table:template>
+                                        <Text id="_IDGenText15" text="{employeeModel>hours/1}"/>
+                                    </table:template>
+                                </table:Column>
+
+                                <table:Column id="_IDGenColumn17">
+                                    <Label id="_IDGenLabel16" text="Day 3"/>
+                                    <table:template>
+                                        <Text id="_IDGenText16" text="{employeeModel>hours/2}"/>
+                                    </table:template>
+                                </table:Column>
+
+                                <table:Column id="_IDGenColumn18">
+                                    <Label id="_IDGenLabel17" text="Day 4"/>
+                                    <table:template>
+                                        <Text id="_IDGenText17" text="{employeeModel>hours/3}"/>
+                                    </table:template>
+                                </table:Column>
+
+                                <table:Column id="_IDGenColumn19">
+                                    <Label id="_IDGenLabel18" text="Day 5"/>
+                                    <table:template>
+                                        <Text id="_IDGenText18" text="{employeeModel>hours/4}"/>
+                                    </table:template>
+                                </table:Column>
+
+                                <table:Column id="_IDGenColumn20">
+                                    <Label id="_IDGenLabel19" text="Total"/>
+                                    <table:template>
+                                        <Text id="_IDGenText19" text="{employeeModel>Total}"/>
+                                    </table:template>
+                                </table:Column>
+                            </table:columns>
+                        </table:Table>
+                    </IconTabFilter>
+                </items>
+            </IconTabBar>
+
+            <VBox id="approvalsSection" class="sapUiSmallMarginTop">
+                <Label id="_IDGenLabel20" text="Approved by: ____________________"/>
+                <Label id="_IDGenLabel21" text="Date: ____________________"/>
+            </VBox>
+
+            <Button id="_IDGenButton" text="Download PDF" press=".onDownload" class="sapUiSmallMarginTop"/>
+        </content>
+    </Page>
+</mvc:View>
